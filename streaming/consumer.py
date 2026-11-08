@@ -2,6 +2,8 @@ from kafka import KafkaConsumer
 import json
 from data.db_connection import get_connection
 
+import utils.transport
+import utils.session
 conn=get_connection()
 cursor=conn.cursor()
 consumer=KafkaConsumer('stock-prices',bootstrap_servers='localhost:9092',

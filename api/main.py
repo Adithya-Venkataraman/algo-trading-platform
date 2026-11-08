@@ -12,6 +12,8 @@ from datetime import datetime
 import os
 from dotenv import load_dotenv
 from sqlalchemy import create_engine
+import utils.transport
+import utils.session
 load_dotenv()
 engine=create_engine("postgresql://trading:trading123@localhost:5432/trading_db")
 # initialize app
